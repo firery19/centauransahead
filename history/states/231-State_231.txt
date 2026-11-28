@@ -3,17 +3,14 @@ state={
 	id=231
 	name="STATE_231"
 	resources={
-		coal = 5
+		coal = 13
 		tungsten = 2
-		steel = 5
+		steel = 11
 	}
 	history={
 		owner = CET
 		add_core_of = CET
 		add_core_of = ERI
-		add_dynamic_modifier = { 
-			modifier = eridanus_state_modifier
-		}
 		1944.1.1.12 = {
 			owner = ANT
 			controller = ANT

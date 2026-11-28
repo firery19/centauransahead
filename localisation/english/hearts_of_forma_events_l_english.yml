@@ -5,6 +5,13 @@
  news.caromite.b:0 "Kill them"
  news.caromite.c:0 "Relocate them"
  
+ news.distant.t:0 "An ancient altar calls"
+ news.distant.d:0 "On a deserted island most detached from the Centauran continent, barring the Lacertan landmass, a beacon was found on the most western island of the Vulpan Isles. It calls out from an ancient altar to the stars above."
+ news.distant.a:0 "Harness the power of the Stars"
+ news.distant.b:0 "Destroy the Stars above"
+ news.distant.c:0 "Use the power for the cannon"
+ news.distant.e:0 "Leave it be"
+ 
  # mod news
  
  #MINIMIZE_EVENT:0 "§GClick§! to Minimize. Event will be placed in the Event Queue under §HEvents and Decisions§!."

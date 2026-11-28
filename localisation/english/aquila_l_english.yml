@@ -5,7 +5,28 @@
 
  #traits
  military_council:0 "Military Council"
- 
+ ###Characters
+ AQU_caleb_thorne:0 "Caleb Thorne"
+ AQU_henri_delacroix:0 "Henri Delacroix"
+ AQU_arthur_vance:0 "Arthur Vance"
+ AQU_gabriel_rousseau:0 "Gabriel J. Rousseau"
+ AQU_henri_dubois:0 "Henri L. Dubois"
+ AQU_adonis_estrada:0 "Adonis C. Estrada"
+ AQU_adrian_forrest:0 "Adrian B. Forrest"
+ AQU_lucien_montclair:0 "Lucien A. Montclair"
+ AQU_olivier_beaumont:0 "Olivier C. Beaumont"
+ AQU_john_aquila_jr:0 "John F. Aquila Jr."
+ AQU_malik_banneker:0 "Malik A. Banneker"
+ AQU_clara_Sterling:0 "Clara L. Sterling"
+ AQU_gideon_hayes:0 "Gideon V. Hayes"
+ AQU_silas_lindwood:0 "Silas F. Lindwood"
+ AQU_garrick_vance:0 "Garrick A. Vance"
+ AQU_john_aquila:0 "John F. Aquila"
+ AQU_julian_thorne:0 "Julian M. Thorne"
+ AQU_military_council:0 "Provisional Military Administrative Council"
+ AQU_leonard_falkner:0 "Leonard R. Falkner"
+ AQU_ewan_fouwler:0 "Ewan L. Fouwler"
+ AQU_lucas_silva:0 "Lucas Silva"
  ##########
  # industry
  ##########
@@ -99,7 +120,7 @@
  AQU_liberal_reorganize_CPP_desc:0 "Reorganize The CPP"
  
  AQU_failed_election:0 "Failed Election"
- AQU_failed_election:0 "Failed Election_desc"
+ AQU_failed_election_desc:0 "Failed Election"
  
  AQU_the_kings_return:0 "Our Glorious king, Lucas Silva!"
  AQU_the_kings_return_desc:0 "Our Glorious king, Lucas Silva!"
@@ -716,6 +737,7 @@
  dismantle_e_rof:0 "Dismantle Eastern Forts"
  dismantle_s_rof:0 "Dismantle Southern Forts"
  AQU_army_management:0 "Army Management"
+ AQU_army_management_desc:0 "Army Management"
  fix_army_rust_a:0 "Rectify The Rusting Army"
  fix_army_rust_b:0 "Rectify The Rusting Army"
  fix_army_rust_c:0 "Smoothen The Army"
@@ -726,9 +748,20 @@
  AQU_increase_education_funding_desc:0 "Fixing our last term's mistake."
  AQU_wartime_army_reform:0 "Wartime Army Reform"
  AQU_wartime_army_reform2:0 "Army Reform"
+ AQU_leonite_rebellion:0 "Leonite Rebellion"
+ AQU_leonite_rebellion_desc:0 "The Grand Army of the Prides, also known as GAP, is an infamous terrorist and militia organisation that operates in the western borderlands. As the largest Leonite separatist organisation, it's influence poses a direct threat to our national security. If they succeeds, our investments in eastern part of the Ring Of Fire will be for nothing. \n \nOur information on the GAP: £GFX_inspect_texticon [?AQU_gap_information] \nStrength of the GAP: £GFX_war_score [?AQU_gap_strength] \n\n In conclusion the risk of us facing a Leonite Revolt is [AQU_GAP_status]\n\n"
  
  AQU_leonites_revolt:0 "Leonites Revolt"
  AQU_leonites_revolt_desc:0 "The time is ticking, the mighty lion will be freed from the eagle's chains..."
+ 
+ # agro industrialisation goes here
+ 
+ AQU_GAP_activities:0 "GAP Activities"
+ AQU_open_police_investigation:0 "Local Police investigation"
+ AQU_birbe_leonites:0 "Bribe Local Leonites"
+ AQU_increase_patrol:0 "Increase Patrol"
+ AQU_raid_GAP_positions:0 "Raid GAP Positions"
+
  
  AQU_material_salvaging:0 "Material Salvaging"
  AQU_material_salvaging_desc:0 "Every last bit for the war effort."
@@ -783,7 +816,10 @@
  AQU_newgens_idea:0 "New Generation"
  AQU_newgens_idea_desc:0 "The old generations, stuck with their defensive positions and slow attacks cannot be trusted to lead the changing landscapes of war. Our new officers will handle the innovation and thinking of the new warfare to come."
  AQU_leonite_problem_idea_desc:0 "§REven though Leonite resistances are rare, but there are still certain groups who'll use any means possible to advocate separatism. If we do not impose stricter policies the situation could get out of hand§"
- AQU_underfunded_school:0 "Underfund Technological Development"
+ AQU_underfunded_school:0 "Underfund R&D Development"
+ AQU_underfunded_school_desc:0 "The R&D sectors of Aquila have been long neglected by the government, allocating the already limited funds in favor of other domestic issues. Consequently, Aquila's technological development is lacking behind their neighors."
+ AQU_agrarian_society_desc:0 "Aquila is a largely agrarian society, focused around agriculture and forestry. It still maintains industrial capacity in cities and is active in the Libran Ocean trade through the port city of Vista."
+ AQU_conservative_majority_desc:0 "The DAP have scored a major victory in the senate during the last term, with high popularity and approval ratings many speculate it's impossible for them to lose in the next election."
 
 
  ############
@@ -801,19 +837,23 @@
  # misc
  ######
  grease_wars_start:0 "Grease Wars has started"
- decision_cost_CP_20_ArmXP_20:0 "§H10§! £GFX_command_power §H10§! £GFX_army_experience"
- decision_cost_CP_20_ArmXP_20_blocked:0 "§R10§! £GFX_command_power §R10§! £GFX_army_experience"
- decision_cost_CP_20_ArmXP_40:0 "§H10§! £GFX_command_power §H10§! £GFX_army_experience"
- decision_cost_CP_20_ArmXP_40_blocked:0 "§R10§! £GFX_command_power §R10§! £GFX_army_experience"
+ decision_cost_CP_20_ArmXP_20:0 "£GFX_command_power §H10§! £GFX_army_experience §H10§!"
+ decision_cost_CP_20_ArmXP_20_blocked:0 "£GFX_command_power §R10§! £GFX_army_experience §R10§!"
+ decision_cost_CP_20_ArmXP_40:0 "£GFX_command_power §H10§! £GFX_army_experience §H10§!"
+ decision_cost_CP_20_ArmXP_40_blocked:0 "£GFX_command_power §R10§! £GFX_army_experience §R10§!"
+ decision_cost_100gun_5information:0 "£GFX_inspect_texticon §H5§! £GFX_infantry_equipment_text_icon §H100§!"
+ decision_cost_100gun_5information_blocked:0 "£GFX_inspect_texticon  §R5§! £GFX_infantry_equipment_text_icon §R100§!"
+ decision_cost_500gun_10xp:0 "£GFX_army_experience §H10§! £GFX_infantry_equipment_text_icon §H500§!"
+ decision_cost_500gun_10xp_blocked:0 "£GFX_army_experience §R10§! £GFX_infantry_equipment_text_icon §R500§!"
  decision_cost_CP_20_ArmXP_20_tooltip:0 "It costs $cp_10_cost_blocked$  to take the decision
- cp_10_cost_blocked:0 "§R10§! £GFX_command_power"
+ cp_10_cost_blocked:0 "£GFX_command_power §R10§!"
  cp_10_cost_tooltip:0 "It costs $cp_10_cost_blocked$  to take the decision"
  AQU_cg_recruit_many:0 "4 Militia Civil Guard units will appear in the Aquilan Heartland."
  AQU_cg_recruit_elite:0 "2 Integrated Civil Guard units will appear in Volucris."
  AQU_cg_recruit_normal:0 "2 normal trained Civil Guard units will appear in Volucris."
  AQU_cg_effective_up:0 "§YIncreases effectiveness of Civil Guard Recruitment§!."
  AQU_decision_allow:0 "§YAllows a decision to be taken.§!"
- 1civ_cost_blocked:0 "§R1§! £GFX_civ_factory"
+ 1civ_cost_blocked:0 " £GFX_civ_factory §R1§!"
  1civ_cost_tooltip:0 "It costs 1 £GFX_civ_factory  to take the decision"
  
  decision_cost_ArmXP_200:0 " £GFX_army_experience §H200§! £GFX_army_experience"
@@ -826,12 +866,48 @@
  
  # When faced with everything, you cant do anything. <-?
  
+ #######
+ #defined text
+ #######
+ AQU_gap_strength_text_REVOLT:0 "§RImminent§!"
+ 
+ AQU_gap_strength_text_high:0 "§OPossible§!"
+ 
+ AQU_gap_strength_text_medium:0 "§YQuite possible§!"
+ 
+ AQU_gap_strength_text_low:0 "§7Unlikly§!"
+ 
+ AQU_gap_strength_text_negligible:0 "§GImpossible§!"
+ 
+ AQU_agro_industrialisation_progress_text_none:0 "have §Rnot yet begun§! transitioning into an"
+ 
+ AQU_agro_industrialisation_progress_text_done_low:0 "have §Ostarted§! transitioning into an"
+ 
+ AQU_agro_industrialisation_progress_text_done_medium:0 "is §Yin the progress§! of transitioning into an"
+ 
+ AQU_agro_industrialisation_progress_text_high:0 "is §7on the verge§! of becoming an"
+ 
+ AQU_agro_industrialisation_progress_text_done:0 "has §GSuccessfully§! transitioned"
+ 
+ 
  
  #######
  #custom tooltip
  ######
  
- AQU_unlock_decision_tt:0 "£GFX_decision_icon_small §YEnables New Decision§!" 
+ AQU_unlock_decision_tt:0 "£GFX_decision_icon_small §YEnables New Decision§!"
+ 
+ AQU_raid_gap_decision_tt:0 "  £GFX_war_score GAP §Ystrength§! lowers §Yby§! §G5§!" 
+ 
+ AQU_gap_patrol_tt:0 "  £GFX_war_score GAP §Ystrength§! lowers §Yby§! §G2§!" 
+ 
+ AQU_gap_birbe_tt:0 "  £GFX_inspect_texticon GAP §Yinformation§! increases §Yby§! §G1§!"
+ 
+ AQU_gap_police_investigation_tt:0 "  £GFX_inspect_texticon GAP §Yinformation§! increases §Yby§! §G5§!"
+ 
+ AQU_gap_activities_tt:0 "  £GFX_war_score GAP §Ystrength§! increases §Yby§! §R8§!" 
+ 
+ AQU_time_to_start_campaigning_tt:0 "It's time to start campaigning"
  
  AQU_increase_tt:0 "Modify §YUnderfund Technological Development§! by £GFX_research_icon research speed: §G+10%§!"
  

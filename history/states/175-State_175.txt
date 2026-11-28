@@ -1,12 +1,15 @@
 state={
 	id=175
 	name="STATE_175"
+	resources={
+		aluminium=11
+	}
 	history={
 		owner = URS
 		add_core_of = CNS
-1947.1.1 = {
-	owner = HYS
-}
+		1947.1.1 = {
+			owner = HYS
+		}
 		buildings = {
 			infrastructure = 1
 		}

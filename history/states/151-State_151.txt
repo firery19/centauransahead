@@ -5,6 +5,8 @@ state={
 	resources={
 		steel=5
 		coal=2
+		chromium=9
+		aluminium=6
 	}
 	history={
 		owner = AUR

@@ -4,10 +4,10 @@ state={
 	name="STATE_72"
 	resources = {
 		aluminium = 0
-		steel = 65
+		steel = 0
 		tungsten = 17
 		chromium = 0
-		coal=13
+		coal=0
 	}
 	history={
 		owner = RIA

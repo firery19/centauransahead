@@ -6,6 +6,7 @@ state={
 		steel=21.000
 		tungsten=11.000
 		chromium=9.000
+		aluminium = 31
 	}
 
 	history={

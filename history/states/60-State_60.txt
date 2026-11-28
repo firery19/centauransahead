@@ -4,6 +4,7 @@ state={
 	name="STATE_60"
 	resources={
 		tungsten=13.000
+		chromium = 21
 	}
 
 	history={

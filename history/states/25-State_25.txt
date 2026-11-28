@@ -3,9 +3,10 @@ state={
 	id=25
 	name="STATE_25"
 	resources = {
-        	steel = 87 #iml they got enough to give half their armour medieval armour
+        steel = 87 #iml they got enough to give half their armour medieval armour
 		tungsten = 19
 		coal = 6
+		aluminium = 21
 	}
 	history = {
 		owner = VEG
@@ -49,10 +50,10 @@ state={
 				bunker = 4
 			}
 			2462 = {
-				bunker = 3
+				bunker = 6
 			}
 			4718 = {
-				bunker = 3
+				bunker = 6
 			}
 		}
 		victory_points = {

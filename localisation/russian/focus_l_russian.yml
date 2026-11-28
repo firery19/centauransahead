@@ -1,6 +1,10 @@
 ﻿l_russian:
  WHILE_FOCUSING: "При выборе этого фокуса будут следующие эффекты:\n$EFF$"
  generic_focus: "Национальный фокус"
+ NATIONAL_FOCUS_MUTUALLY_EXCLUSIVE_TREE: "Эти ветви являются взаимоисключающими."
+ NATIONAL_FOCUS_EXCLUSIVE_INFO_DESC: "Взаимоисключающая с"
+ NATIONAL_FOCUS_EXCLUSIVE_INFO_ENTRY: "$FOCUS|Y$"
+ NATIONAL_FOCUS_NO_CURRENT_EFFECT: "В настоящее время фокус не даёт каких-либо эффектов. Изменения политической ситуации в мире могут повлиять на это."
  army_effort: "Развитие армии"
  army_effort_desc: "Несмотря на все новые возможности ведения боевых действий на море и в воздухе, сухопутные войска остаются ключевым элементом войны. При должной подготовке мы сумеем избежать прежнего ада в траншеях."
  equipment_effort: "Развитие снаряжения"
@@ -128,8 +132,8 @@
  air_innovation_2_desc: "Любое преимущество в воздухе для нас крайне ценно. Надо сосредоточить все усилия на развитии истребителей."
  naval_air_effort: "Развитие морской авиации"
  naval_air_effort_desc: "Еще в 1903 году урсанцы показали, каким действенным может быть воздушный удар по водным целям. Нам не следует пренебрегать развитием морской авиации, если мы хотим вести войну с морскими державами."
- monarchist_focus: "Ставка на монархию"
- monarchist_focus_desc: "Наш король - лидер нации. Мы должны сохранить нашу монархию."
+ monarchism_focus: "Ставка на монархию"
+ monarchism_focus_desc: "Наш король - лидер нации. Мы должны сохранить нашу монархию."
  conservative_focus: "Ставка на консерватизм"
  conservative_focus_desc: "Мы должны поставить в приоритет постепенное развитие общества и экономики, необязательно гнатся за самыми новыми вещами.
  liberal_focus: "Ставка на либерализм"
@@ -235,7 +239,7 @@
  COV_increase_coal_production: "Увеличить добычу угля"
  COV_increase_coal_production_desc: ""
  COV_warbonds: "Выпустить военные облигации"
- COV_warbonds_desc:0 ""
+ COV_warbonds_desc: ""
  COV_subsidise_industries: "Субсидировать промышленность"
  COV_subsidise_industries_desc: ""
  COV_address_the_dysfunctional_economy: "Исправить экономику"
@@ -428,7 +432,7 @@
  AQU_support_the_tories: "Второй срок Эвана"
  AQU_support_the_tories_desc: "Президенство Эвана можно легко описать - не самое лучшее, но стабильное. При его администрации экономика была стабильной, но стагнирующей, единственные его достижение это его сельскохозяйственная политика, которые субсидировали для фермеров ради механизации. Можно сказать при нём был застой."
  
- AQU_raise_campaign_funds: "Повысить средства на предвыборную кампанию"
+ AQU_raise_campaign_funds: "Повысить средства на агитацию"
  AQU_raise_campaign_funds_desc: "Средства на предвыборную кампанию очень важны, особенно для поддержки сенаторов от нашей партии, которые встречаются лицом к лицу с проблемами на выборах. Поднимая финансирование нашей кампании мы сможем поднять наши шансы в политической борьбе против ГПП."
  
  AQU_last_minute_deal: "Анализировать достижение ДАН" 
@@ -450,7 +454,488 @@
  AQU_the_kings_return: "Наш замечательный король, Лукас Сильва!"
  
  AQU_prepare_for_the_elections: "Начать предвыборную кампанию"
- AQU_prepare_for_the_elections_desc: "The elections are coming soon and both the liberals and conservatives are slowly starting their campaign. The conservatives are driving around the rural areas, campaigning there among the populace while the liberals are focusing on bigger cities and universities. Even smaller parties like the collectivists started their campaign. Perhaps the politics of Aquila will change greatly..."
+ AQU_prepare_for_the_elections_desc: "Выборы приближаются и что либералы, что консерваторы начинают свои предвыборные кампании. Консерваторы проводят агитацию в основном в сельских районах, в тоже самое время либералы сосредоточились в крупных городах и университетах. Даже небольшие партии по типу НКП или ЛАП начали агитацию. Возможно Аквилу ждут перемены..."
  
  AQU_another_five_years_in_Volucris: "Ещё 5 лет в Волукрисе"
  AQU_another_five_years_in_Volucris_desc: "Выборы закончились, ДАН получили большинство в сенате, мы будем править Аквилой ещё 5 лет."
+
+ AQU_domestic_policy: "Внутреняя политика"
+ AQU_domestic_policy_desc: "Внутреняя политика очень важна для определения курса по которой движется страна, проблема с леонитами и недофинансированное образование вызывает крупные проблемы, которые мы дожны решить."
+ 
+ AQU_continue_economy_policy: "Продолжить наш экономический курс"
+ AQU_continue_economy_policy_desc: "Очередной срок означает что мы можем продолжать проводить нашу экономическу политику без вмешательство, фокусируясь на экономическом росте."
+ 
+ AQU_Aquila_Industrial_Industries: "Субсидировать промышленность"
+ AQU_Aquila_Industrial_Industries_desc: "Не смотря на то что Аквила это в основном аграрная страна, но это не означает что мы должны забить на нашу промышленность."
+ 
+ AQU_industrial_development: "Инвестировать в промышленность"
+ AQU_industrial_development_desc: "Investing in civilian Industrial capacity is a must, regardless of whether it's an agrarian society or not."
+ 
+ AQU_industrial_innovationtion: "Инновации в промышленности"
+ AQU_industrial_innovationtion_desc: "With our new innovationtions we improve our industrial capacity, helping our factories."
+ 
+ AQU_further_industrial_development: "Поддержать индустриализацию"
+ AQU_further_industrial_development_desc: "Мы должны поддерживать дальнейшую индустриализацию ради развития нашей страны."
+ 
+ AQU_con_capitalist_market: "Свободный рыночек"
+ AQU_con_capitalist_market_desc: "Свободный рынок это экономическая система где цены, производство и распространения товаров определяются спросом и предложением, вместо государственного планирования или вмешательства."
+ 
+ AQU_cut_profit_taxes: "Снизить налоги"
+ AQU_cut_profit_taxes_desc: "By cutting profit tax, we can stimulate economic activity, encouraging business investment and innovation, and fuels economic growth."
+ 
+ AQU_low_interest_loan_guarantees: "Кредиты с низкими процентами"
+ AQU_low_interest_loan_guarantees_desc: "Гарантируя кредиты с низкими процентами, мы можем помочь мелкому и среднему бизнесу в конкуренции на рынке."
+ 
+ AQU_infrastructure_investments: "Инвестировать в инфраструктуру"
+ AQU_infrastructure_investments_desc: "Expanding infrastructure will enable necessary transport and Communication for development."
+ 
+ AQU_agricultural_focus: "Поддержать сельское хозяйство"
+ AQU_agricultural_focus_desc: "Агрокультурный сектор является самым прибыльным в нашей экономике, мы должны инвестировать в него больше чем сейчас."
+ 
+ AQU_mechanized_farming_subsidies: "Ограниченная поддержка механизации"
+ AQU_mechanized_farming_subsidies_desc: "While mechanized farming will boost agricultural output and strengthen the economy, excessive subsidies could cause a long-term financial risk. We must limite this spending carefully."
+ 
+ AQU_develop_rural_roads: "Ремонт сельских дорог"
+ AQU_develop_rural_roads_desc: "Мы должны начать строить и ремонтировать дороги в сельской местности, это нам поможет для транспортировки товаров."
+ 
+ AQU_rural_region_development: "Развитие сельских регионов"
+ AQU_rural_region_development_desc: "While rural regions may naturally lag behind urban centers in development, we cannot simply abandon them to decay."
+ 
+ AQU_expand_rural_region_development: "Дальнейшее развитие сёл"
+ AQU_expand_rural_region_development_desc: "While rural regions may naturally lag behind urban centers in development, we cannot simply abandon them to decay."
+ 
+ AQU_expand_rural_educations: "Улучшить сельское образование"
+ AQU_expand_rural_educations_desc: "Education is a necessity in a functional country, regardless of whether it is for city dwellers or rural residents."
+ 
+ AQU_expand_the_cities: "Урбанизация"
+ AQU_expand_the_cities_desc: "A country without proper infrastructure cannot pursue advanced projects."
+ 
+ AQU_aquilan_police: "Защитники стабильности"
+ AQU_aquilan_police_desc: "Law enforcement is the backbone of order, making sure laws are obeyed, crimes are investigated, and public safety and order are maintained."
+ 
+ AQU_support_for_law_enforcement: "Поддержать правоохранительные органы"
+ AQU_support_for_law_enforcement_desc: "Supporting law enforcement is essential not just for maintaining general public safety and crime deterrence, but for countering the growing threat of terrorism and separatism from the Leonites."
+ 
+ AQU_Aquila_Neutrality_Act: "Акт о нейтралитете"
+ AQU_Aquila_Neutrality_Act_desc: "Adopting neutrality can protect ourselves from costly wars and boost market confidence, allowing us to focus more on internal stability and domestic development."
+ 
+ AQU_democratic_armoury: "Арсенал демократии"
+ AQU_democratic_armoury_desc: "Even if we participate in neutrality, this doesn't mean we shouldn't expand our military production capabilities."
+ 
+ AQU_Fund_the_Ministry_of_foreign_affairs: "Fund the Ministry of Foreign Affairs"
+ AQU_Fund_the_Ministry_of_foreign_affairs_desc: "Increase comminication with foreign nations not only will boost our relations, but also preventing unnecssary wars."
+ 
+ AQU_leonite_problem: "Леонитская проблема"
+ AQU_leonite_problem_desc: "The Leonites are an active pain in our neck for ages, we should take action now and remove this irritation before it gets worse."
+ 
+ AQU_increase_patrols: "Увеличить патрули"
+ AQU_increase_patrols_desc: "Those troublesome Leonites will do anything to achieve their separatist dreams, this includes acts of terrorism and riots. We must increase our patrols in this regions to deter our acts."
+ 
+ AQU_stalk_the_restorationist_movement: "Следить за реставрационным движением"
+ AQU_stalk_the_restorationist_movement_desc: "The restorationist movement is a hightly dangerous group of people, actively supporting separatism. We have bases of suspicion that they are connect with the GAP, stalking them allows us to gain more information on them."
+ 
+ AQU_target_the_GAP: "Сфокусироватся на ВАГ"
+ AQU_target_the_GAP_desc: "It is essential for us to activity target and arrest these Leonites terrorists within our nation, as their separatism and terrorism is a national security risk."
+ 
+ AQU_go_on_a_hunting_trip: "Южное Сафари"
+ AQU_go_on_a_hunting_trip_desc: "Какой замечательный денёк! Погода хорошая, солнце не слишком яркое и температура не слишком высокая. Почему-бы не пойти на сафари? На кого мы охотимся? На §Yльвов!"
+ 
+ AQU_review_education_funds: "Спонсировать разработки"
+ AQU_review_education_funds_desc: "Мы должны признать что мы облажались в сфере исследований и разработке при первом сроке Эвана и ДАН, мы должны исправить это пока не стало ещё хуже. Мы должны выделить достаточно денег на разработки, но сколько? "
+ 
+ AQU_defences_of_aquila: "Первая линия обороны"
+ AQU_defences_of_aquila_desc: "Королевская Армия Аквилы является щитом и мечом нашей нации, наша маленькая но отлично обученная армия будет первой линией обороны в случае попытки вторжения на наши земли."
+ 
+ AQU_military_funding_bill: "Пересмотреть военный бюджет"
+ AQU_military_funding_bill_desc: "To improve our soldiers we must first ensure that our funds can support such improvements, otherwise it's all empty talks."
+ 
+ AQU_the_Aquila_Royal_Army: "Улучшить королевскую армию"
+ AQU_the_Aquila_Royal_Army_desc: "The Royal Army are a capable force, but even in peacetime we must maintain it's standards."
+ 
+ AQU_2nd_Antarean_Aquilan_war_defend: "Вторая Антарийско-Аквиланская"
+ AQU_2nd_Antarean_Aquilan_war_defend_desc: "Вторая Антарийско-Аквиланская война была лишь спекуляцией в рядах высшего командования после падения Цетуса. Теперь стало ясно что скорпион с юга не был удолетворён китобойством, он хотел занятся охотой на орла. Встречаясь лицом к лицу с опасностью, каждый патриот должен §R СРАЖАТСЯ ЗА РОДИНУ!"
+ 
+ AQU_increase_regular_troop_training: "Усложнить тренировки"
+ AQU_increase_regular_troop_training_desc: "The Royal Army have a tradition of having one of the most tough training cycles to compensate their size. Since we still face a shortage of new recruits, we must continue this tradition by introducing harsher trainings."
+ 
+ AQU_NCO_training: "Обучать унтер-офицеров"
+ AQU_NCO_training_desc: "NCOs or Non-commissioned officers are the backbone of a functioning military, as they not only enforce discipline and standards, but also train soldiers and advise to the commissioned officers. We need to ensure their capabilities for such important role."
+ 
+ AQU_review_the_doctrine_pre_reform: "Пересмотреть нашу доктрину"
+ AQU_review_the_doctrine_pre_reform_desc: "By reviewing our military doctrine and analysis past battles we can ensure that our commmanders are proficient and knowledgeable when commanding an army."
+ 
+ AQU_secure_ring_of_fire_construction_funds: "Спонсировать постройку кольца огня"
+ AQU_secure_ring_of_fire_construction_funds_desc: "Our people have the right to feel safe. For many years, our country was endangered by Antares. To ensure we hold them back again if they attack us, we should build the ring of fire. However, for a project this large, we need to secure the funds. Although our economy might become a bit slower, we need to be protected."
+ 
+ AQU_falkner's_term: "Президенство Фалкнера"
+ AQU_falkner's_term_desc: "В разработке..."
+ 
+ AQU_the_South_Corvus_War: "Ситуация в южном Корвусе"
+ AQU_the_South_Corvus_War_desc: "Разрозилась война между Корвусом и Цетусом в результате аннексии южного Корвуса в 1886... Голодающий ворон готов сразится в смертельном бою с любым животным, хоть неуклюжей черепахой, хоть с древним китом."
+ 
+ AQU_contact_the_crow: "Переговоры с вороном"
+ AQU_contact_the_crow_desc: "Мы должны рассмотреть конфликт с моральной стороны, Корвус это жертва в этой войне, экономически уничтожены в результате аннексии южного Корвуса Цетусом - Они полностью оправданы в возвращении своих земель."
+ 
+ AQU_keeping_the_eagle_feathers_dry: "Выйти сухими из воды"
+ AQU_keeping_the_eagle_feathers_dry_desc: "Зачем ввязыватся в не нашу войну? Поддержать Корвунскую авантюру довольно рисково, а поддерживая Цетус довольно спорно с моральной стороны. Орлу всё равно на битву между вороной и черепахой."
+ 
+ AQU_contact_the_whale: "Переговоры с китом"
+ AQU_contact_the_whale_desc: "Даже если Корвус оправдан в начинании войны, их недавняя кооперация с импералистическим Антаресом вызывает сомнения. Даже несли Корвус выйграет эту войну, §RАнтарийское влияние в Центавре будет намного выше, что может подставить под сомнения нашу безопасность."
+ 
+ AQU_food_aid_to_cov: "Гуманитарная помощь Корвусу"
+ AQU_food_aid_to_cov_desc: "To support the war effort Corvus have implemented rationing, the Crovuns desperately need food supply and as an agricultural powerhouse we shouldn't stand by and let them starve."
+ 
+ AQU_medical_aid_cov: "Медицинская помощь Корвусу"
+ AQU_medical_aid_cov_desc: "Compare to Cetus the weak Corvus is far lacking in medical supplies, in a moral standpoint we should send medical aid to ease their suffering."
+ 
+ AQU_lend_lease_guns_cet: "Ленд-лиз Цетусу"
+ AQU_lend_lease_guns_cet_desc: "The past between Cetus and Aquila is complicated, but when compared to Antares we'll help them in any time of the day. This act will provide the Cetans with the necessary means to resist the Crovuns and the growing Antares influence."
+ 
+ AQU_aquilan_volunteer_force: "Aquilan Advisors"
+ AQU_aquilan_volunteer_force_desc: "Sending advisors into a foreign war might seem idiotic at first, Yet, this conflict extends far beyond control over South Corvus, it is the frontline against Antares’ expansionism. If Cetus falls we might be next...."
+ 
+ AQU_send_attache_sc: "Выслать наблюдателей"
+ AQU_send_attache_sc_desc: "No matter which side you support, observing this war offers valuable firsthand information on modern military tactics. We must not waste this opportunity to deepen our understanding of modern warfare."
+ 
+ AQU_wartime_propaganda: "Пропаганда военного времени
+ AQU_wartime_propaganda_desc: "The Ants will not be able to beat our spirit, the hearts and minds of the Aquilan people are indestructible. We beat them before and we'll beat them again!"
+ 
+ AQU_adopting_M99_rifle:  "Принять М99"
+ AQU_adopting_M99_rifle_desc: "While our army uses the old and trusty single shot Albus Graham rifle series, it is time to adopt a completely new weapon. Most of the armies on our continent use some type of bolt action rifle, like for example, the not-so-long-ago adopted Modelo 1898 in Vega. We should adopt a new bolt action rifle, as they have faster fire rate and are overall more effective."
+ 
+ AQU_adopting_efforts: "Усилия по принятию М99"
+ AQU_adopting_efforts_desc: "Even though we invented a new type of rifle, our industry still isn´t fully ready to produce it and many of our factories are still producing the old albus graham rifle. We should get new machinery in our factories, so that our industry is fully capable of producing this new kind of weapon."
+ 
+ AQU_develop_the_M2: "Разработать М12" 
+ AQU_develop_the_M2_desc: "Warfare is rapidly evolving, artillery is deadlier than ever, and combat vehicles are now equipped with machine guns. To adapt to this new era of warfare, we must increase our firepower. The development of the M12 submachine allow our frontline soldiers to gain significantly more firepower, ensuring we hold the upper hand against armies that still uses bolt-action rifles."
+ 
+ AQU_M2_production_efforts: "Усилия по производству М12"
+ AQU_M2_production_efforts_desc:0 "Even though we developed the M12, our industry isn't able to fully adopt and produce the M12 in mass, we should increase our efforts in replacing the bolt-action rilfes with the newly made M12 to ensure our troops with more firepower."
+ 
+ AQU_the_civil_guard:0 "The Civil Guard"
+ AQU_the_civil_guard_desc:0 "Civil Guards are civilian volunteers and policemen who were called up in their country's hour of need. Due not being trained or receive standardized equipments, Civil guards often carry a variety of self-owned firearms and wear anything from civilian coats and hats to police uniforms."
+ 
+ AQU_a_tight_policy:0 "A Tight Policy"
+ AQU_a_tight_policy_desc:0 "The Civil Guards are patriots who wish to defend the beloved nation without enduring the harsh army treatment. Even though aims of the Civil Guards are to protect the nation, it is still a highly conerning to have people with guns running around."
+ 
+ AQU_a_loose_policy:0 "A Loose Policy"
+ AQU_a_loose_policy_desc:0 "Imposing a looser policy will encourage more and more people to willingly join the Civil Guard. After all, when you can prove your loyalty and patriotism just by signing your name on a list, who would refuse?"
+ 
+ AQU_continue_monthly_reporting:0 "Increase Monthly Report"
+ AQU_continue_monthly_reporting_desc:0 "While monthly reporting of guns and Civil Guard members already exist, but they are often times sloppy done. Increase and standardize the monthly reporting will allow the government to track and calculate mobilisable Civil Guards."
+ 
+ AQU_civil_guard_subsidies:0 "Civil Guard Subsidies"
+ AQU_civil_guard_subsidies_desc:0 "Subsiding the Civil Guardsman will give our people more incentive to join the Civil Guard, increasing the mobilisable guardsman incase of a war."
+ 
+ AQU_minimum_training:0 "standardize Minimum Training"
+ AQU_minimum_training_desc:0 "Although Civil Guards are traditional an untrained militia force, they would be obviously more effective if we provide standardised training to them, even if the training is only a 3 week short courses."
+ 
+ AQU_wartime_factories:0 "Convert Civilian Factories"
+ AQU_wartime_factories_desc:0 "The Ants are coming, we must increase produce of our military equipments, converting previously consumer good related factories into producing military equipment will boost our logistics and war efforts."
+ 
+ AQU_national_defense_bond:0 "National Defense Bonds"
+ AQU_national_defense_bond_desc:0 "The cost of maintaining a stable war effort is surprising higher than anyone could imagine, even though our national treasury can maintain the war effort to some extent, it would be better to have more for emergencies."
+ 
+ AQU_hold_the_ring_of_fire_at_all_cost: "Удержать кольцо любой ценой!"
+ AQU_hold_the_ring_of_fire_at_all_cost_desc: "Кольцо огня - Первая линия обороны против подонков с юга, наши бойы должны удержать §RЛЮБОЙ ЦЕНОЙ§! надо выйграть время на мобилизацию нации!"
+ 
+ AQU_unite_the_people: "Пропаганда национализма"
+ AQU_unite_the_people_desc: "Promating nationalism is a great way to push the masses to join the war effort against the dirty Ants, from the students in the schools to the workers in the factories, the people of Aquila must unite under a common cause!"
+ 
+ AQU_new_form_of_communication:0 "A New Form Of Communication"
+ AQU_new_form_of_communication_desc:0 "Radios are essential in a modern military, as they enhance communication and chain-of-command response times, allowing our army to be more coordinated."
+ 
+ AQU_we_are_losing:0 "We are losing..."
+ AQU_we_are_losing_desc:0 "Where all the roads have ended, but the path we walk does not! It is apparent to everyone in Aquila, that we must continue the Fight §Rtill the end!§! §YFor this is not the end, nor the beginning of it, but the end of the beginning.§!"
+ 
+ AQU_desperate_military_reforms:0 "Desperate Military Reform"
+ AQU_desperate_military_reforms_desc:0 "It is clear that our army isn't prepare for such wars, therefore it is essential to keep our army modernised to the current standards."
+ 
+ AQU_will_wins_Wars:0 "Will Wins Wars"
+ AQU_will_wins_Wars_desc:0 "Winning a war is not only about logistics, technology, or military tactics. Tt is also about the will to fight, only with the will to fight can our army succeed on the battlefield."
+ 
+ AQU_stubborn_defence:0 "Stubborn Defence"
+ AQU_stubborn_defence_desc:0 "In such situations, every inch of the eagle's nest must be defended, every inch of land must be fought and paid in their red Antareans blood. For every second we fought, means every second Aquila lives on."
+ 
+ AQU_discipline_above_alll: "Дисциплина выше всего"
+ AQU_discipline_above_alll_desc: "Our lines are breaking, our cities are falling, and panic spreads through all fronts like wildfire. Retreating is no longer an option, we must treat every fight like it's our last. Now, It's either fight or die."
+ 
+ AQU_defence_in_depth:0 "Defence In Depth"
+ AQU_defence_in_depth_desc:0 "The valuable experience of warfare taught us that delaying rather than preventing the advance of an attacker and causing additional casualties by yielding space can be more tactically superior than sending thousand of men into a same trench over and over again."
+ 
+ AQU_utillze_the_terrain:0 "Utillze The Terrain"
+ AQU_utillze_the_terrain_desc:0 " Our divisions are not equipped with the latest equipment, but if there is something we know deeply it is our own lands. We can use every tree, hill, and field to our advantage, and thus make the experience of any who dare to invade a living hell. "
+ 
+ AQU_strike_when_they_don't_see:0 "Strike When They Don't See"
+ AQU_strike_when_they_don't_see_desc:0 "No successful commander ever struck the enemy where and how they expected it. Deception is foundational to war and we must always seem to be weak when we are strong, and strong when we are weak. "
+ 
+ AQU_defend_the_cities:0 "Defend The Cities"
+ AQU_defend_the_cities_desc:0 "With the threat of antarean invasion, we should focus on improving the defense of our towns and cities. We can achieve this by fortifying the streets. However, we need someone who knows the streets well enough to place the fortifications well... Who knows it the best? The inhabitants of those towns. Thus we shall establish town defense councils, which will plan the fortifications."
+ 
+ AQU_prepare_for_battle_of_talona:0 "Prepare The Batlle Of Talona"
+ AQU_prepare_for_battle_of_talona_desc:0 "Talona is a very important city in the northeast of Aquila. In case Volucris falls, it could become our new provisional capital. Although it lays in deep forests, it is connected via few important roads, mainly route 23. We could mine the road and dig deep trenches against the tanks to stop the enemy. In case the enemy reaches the town, we should of course fortify the streets and the metro."
+ 
+ AQU_prepare_for_battle_of_volucris:0 "Prepare The Battle Of Volucris"
+ AQU_prepare_for_battle_of_volucris_desc:0 "Volucris is without a doubt our most important city, the centre of the nation, the seat of our beloved king and the Senate. If we let it fall, our country will be severely crippled in terms of communications and infrastructure. We should focus on fortificating our capital. We can't let it fall in the hands of the enemy!"
+ 
+ AQU_increase_cg:0 "Increase Civil Guard"
+ AQU_increase_cg_desc:0 "Raising Civil Guards is more cost effective and easier than integrate them into the military, imagine the logistics strain that would happen if we Integrate them."
+ 
+ AQU_integrate_cg:0 "Integrate the Civil Guard"
+ AQU_integrate_cg_desc:0 "The Civil Guard supports our troops during wartime in urban areas, but improvements could be made. By integrating the Civil Guards into the military they will receive simple training, standardised weapons and uniform. This will allow the Civil Guardsmen be more effective on the battlefield than before."
+ 
+ AQU_develop_tank:0 "Develop The AHT"
+ AQU_develop_tank_desc:0 "Applying what we have learned from the Antarean Tanks, we can copy their design and develop our own armored tank as well. The AHT shall be a mechanized and heavily armoured force of steel that will halt the enemy's advances."
+ 
+ AQU_emergency_tank_production:0 "Emergency Tank Production"
+ AQU_emergency_tank_production_desc:0 "The AHT has proven itself to be a force to be reckoned with, we must fasten the production of such amazing vehicle as fast as we could, the AHT will turn the ties of the WAR!"
+ 
+ AQU_research_tank_doctrine:0 "Research Tank Doctrine"
+ AQU_research_tank_doctrine_desc:0 "Every good weapon can be ruined by how the user uses it, every bad weapon can be effective by how the user uses it. "
+ 
+ AQU_to_the_blue_skies:0 "To The Blue Skies"
+ AQU_to_the_blue_skies_desc:0 "A new front have been revealed by the invention of planes, the skies. We can not allow the Antareans to keep dominating, it is a shame that the eagle with wings couldn't protect it's sky while the scorpion without wings dominates it"
+ 
+ AQU_lesson_from_the_canis_war:0 "Lession From The Canis War"
+ AQU_lesson_from_the_canis_war_desc:0 "By inspecting the Canis War we can learn from the Ursan, even though the Ursans mostly used the airforce for recon purposes, we can still learn about valuable tactics of camouflaging."
+ 
+ AQU_observe_the_AIAF:0 "Observe The AIAF"
+ AQU_observe_the_AIAF_desc:0 "To further prepare our airforce we can observe the AIAF in the skies, what is a better way to learn than just observing it yourself?"
+ 
+ AQU_defend_our_skies: "Защитить небеса"
+ AQU_defend_our_skies_desc: "Our Preparation finally paid off, the Royal Aquilan Airforce is ready for takeoff, we will claim our eagle's sky!"
+ 
+ AQU_mass_barrage:0 "Mass Barrage"
+ AQU_mass_barrage_desc:0 "As a wise man once said "How do you solve a practical problem? The answer, use a gun, and if that don't work... Use more gun.""
+ 
+ AQU_flexible_artillery_command:0 "Flexible Artillery Command"
+ AQU_flexible_artillery_command_desc:0 "Having a flexible artillery command allows our artillery units to rapidly shift, decentralize or mass their fire support across a battlefield based on real-time threats"
+ 
+ AQU_on_call_artillery_support:0 "Call For Fire"
+ AQU_on_call_artillery_support_desc:0 "Having our troops on the ground be able to indentify and call for artillery support independently allows our artillery to be more deadly and flexible than ever."
+ 
+ AQU_centralized_artillery_command:0 "Centralized Artillery Command"
+ AQU_centralized_artillery_command_desc:0 "By concentrating the fire direction, target prioritization, and tactical control of all artillery assets under a unified command, we can pour shells into a strategic points. "
+ 
+ AQU_planned_barrage:0 "Planned Barrage"
+ AQU_planned_barrage_desc:0 "Before our troop's every move, the artillery will calculate every coordinate and strategic points on a map. When our troops go on the attack, the synchronized barrage of shells along side of the infantry will crush any enemies on our path."
+ 
+ AQU_recon_tactics:0 "Recon Tactics"
+ AQU_recon_tactics_desc:0 "Having recons to provide location of the enemy is a must, since our artillery can not fire at the enemy if they don't know where they are."
+ 
+ AQU_victory_b: "Победа?"
+ AQU_victory_b_desc: "Это... Победа?" ###Партий много, Аквила одна. Аквила, Сильва, Победа.
+ 
+ AQU_announce_total_mobilization: "Объявить тотальную мобилизацию"
+ AQU_announce_total_mobilization_desc: "To win this losing war, we must use everything available in our ability to avoid total annihilation of our people and our ideals, even if something us be sacrificed."
+ 
+ AQU_integrate_cgww: "Интегрировать гражданскую гвардию"
+ AQU_integrate_cgww_desc: "The Civil Guard supports our troops during wartime in urban areas, but improvements could be made. By integrating the Civil Guards into the military they will receive simple training, standardised weapons and uniform. This will allow the Civil Guardsmen be more effective on the battlefield than before."
+ 
+ AQU_increase_cg_bawewewaewa: "Расширить гвардию"
+ AQU_increase_cg_bawewewaewa_desc: "Набирать больше людей в гражданскую гвардию намного дешевле нежели интегрировать её в армию, не забудем про логистику в случае интеграции."
+ 
+ AQU_the_homefront: "Домашний фронт"
+ AQU_the_homefront_desc: "Война это не только снаряжение, артиллерия, пехота или авиация; это ещё и дух нации."
+ 
+ AQU_nationalizing_war_factories:0 "Nationalise Factories"
+ AQU_nationalizing_war_factories_desc:0 "Continue efforts to expand our military factories are necessary to meet the demands for new equipment."
+ 
+ AQU_control_the_media:0 "Total Control The Media"
+ AQU_control_the_media_desc:0 "There is no room for independent media in this kind of situation, their honest report on front could destroy our homefront's morale, sabotaging the war effort."
+ 
+ AQU_crush_defeatism:0 "Crush Defeatism"
+ AQU_crush_defeatism_desc:0 "In the time of need, every man, woman or even child should all focus on one goal and one goal only, §YVICTORY.§!"
+ 
+ AQU_material_salvaging_program:0 "Material Salvaging Program" 
+ AQU_material_salvaging_program_desc:0 "Steel is deeply foundational for our industries, to support the war effort, we expect every household to lend a hand for our common struggle."
+ 
+ AQU_mobilize_the_woman_and_children:0 "Mobilise The Woman And Childern"
+ AQU_mobilize_the_woman_and_children_desc:0 "Sending woman and childerns to the factories might be ethically and morally wrong, but to fill the factories this is a necessary step to make for the final victory."
+ 
+ AQU_solve_the_lack_of_workers_problem:0 "Solve The Shortage Of Workers"
+ AQU_solve_the_lack_of_workers_problem_desc:0 "With our men marching to the frontlines, It is time to call upon the other half of our nation. By bringing women into the factories and assembly lines, we will ensure that every soldier will receive their fair share of supplies. Total war requires total mobilization."
+ 
+ AQU_full_military_controll:0 "Full Military Control"
+ AQU_full_military_controll_desc:0 "Some might call this an overreach of power, a clear sign that Aquila is devolving into dictatorship, to those people who doubt our motives I ensure you our only motive is to free our country from the Ants no matter this cost." 
+ 
+ AQU_wartime_military_reforms:0 "Wartime Military Reforms"
+ AQU_wartime_military_reforms_desc:0 "With our newly learned experience of modern war, we will implement them into the iron army in hopes of reaching the same level as our enemies. "
+ 
+ AQU_will_wins_Wars_b:0 "Will Wins Wars"
+ AQU_will_wins_Wars_b_desc:0 "Winning a war is not only about logistics, technology, or military tactics. Tt is also about the will to fight, only with the will to fight can our army succeed on the battlefield."
+ 
+ AQU_stubborn_defence_b:0 "Stubborn Defence"
+ AQU_stubborn_defence_b_desc:0 "In such situations, every inch of the eagle's nest must be defended, every inch of land must be fought and paid in their red Antareans blood. For every second we fought, means every second Aquila lives on."
+ 
+ AQU_discipline_above_alll_b:0 "Discipline Above All"
+ AQU_discipline_above_alll_b_desc:0 "Our lines are breaking, our cities are falling, and panic spreads through all fronts like wildfire. Retreating is no longer an option, we must treat every fight like it's our last. Now, It's either fight or die."
+ 
+ AQU_defence_in_depth_b:0 "Defence In Depth"
+ AQU_defence_in_depth_b_desc:0 "The valuable experience of warfare taught us that delaying rather than preventing the advance of an attacker and causing additional casualties by yielding space can be more tactically superior than sending thousand of men into a same trench over and over again."
+ 
+ AQU_utillze_the_terrain_b:0 "Utillze The Terrain"
+ AQU_utillze_the_terrain_b_desc:0 " Our divisions are not equipped with the latest equipment, but if there is something we know deeply it is our own lands. We can use every tree, hill, and field to our advantage, and thus make the experience of any who dare to invade a living hell. "
+ 
+ AQU_strike_when_they_dont_see_b:0 "Strike When They Don't See"
+ AQU_strike_when_they_dont_see_b_desc:0 "No successful commander ever struck the enemy where and how they expected it. Deception is foundational to war and we must always seem to be weak when we are strong, and strong when we are weak. "
+ 
+ AQU_develop_tank_b:0 "Develop The AHT"
+ AQU_develop_tank_b_desc:0 "Applying what we have learned from the Antarean Tanks, we can copy their design and develop our own armored tank as well. The AHT shall be a mechanized and heavily armoured force of steel that will halt the enemy's advances."
+ 
+ AQU_emergency_tank_production_b:0 "Emergency Tank Production"
+ AQU_emergency_tank_production_b_desc:0 "The AHT has proven itself to be a force to be reckoned with, we must fasten the production of such amazing vehicle as fast as we could, the AHT will turn the ties of the WAR!"
+ 
+ AQU_research_tank_doctrine_b:0 "Research Tank Doctrine"
+ AQU_research_tank_doctrine_b_desc:0 "Every good weapon can be ruined by how the user uses it, every bad weapon can be effective by how the user uses it. "
+ 
+ AQU_to_the_blue_skies_b:0 "To The Blue Skies"
+ AQU_to_the_blue_skies_b_desc:0 "A new front have been revealed by the invention of planes, the skies. We can not allow the Antareans to keep dominating, it is a shame that the eagle with wings couldn't protect it's sky while the scorpion without wings dominates it"
+ 
+ AQU_lesson_from_the_canis_war_b:0 "Lession From The Canis War"
+ AQU_lesson_from_the_canis_war_b_desc:0 "By inspecting the Canis War we can learn from the Ursan, even though the Ursans mostly used the airforce for recon purposes, we can still learn about valuable tactics of camouflaging."
+ 
+ AQU_observe_the_AIAF_b:0 "Observe The AIAF"
+ AQU_observe_the_AIAF_b_desc:0 "To further prepare our airforce we can observe the AIAF in the skies, what is a better way to learn than just observing it yourself?"
+ 
+ AQU_defend_our_skies_b:0 "Defend Our Skies"
+ AQU_defend_our_skies_b_desc:0 "Our Preparation finally paid off, the Royal Aquilan Airforce is ready for takeoff, we will claim our eagle's sky!"
+ 
+ AQU_Operation_Silva: "Операция Сильва"
+ AQU_Operation_Silva_desc: "Во имя нашего короля, Лукаса Сильвы, Аквила должна быть освобождена из рук врага. Каждый метр нашей родины должен быть возвращён в гнездо орла."
+ 
+ AQU_victory: "Победа?"
+ AQU_victory_desc: "Это... Победа?" ###Партий много, Аквила одна. Аквила, Сильва, Победа.
+ 
+ AQU_aquila_the_unconquerable:0 "Aquila The Unconquerable"
+ AQU_aquila_the_unconquerable_desc:0 "Through mud and blood we have proven ourself to be the unconquerable eagle of Centaura. Twice, twice those Antarean tried to annihilation our spirit and twice we prevailed. The future of Aquila will be held in OUR hands."
+ 
+ ###generic war Reform
+ AQU_aquila_under_attack_generic: "Аквила под атакой!"
+ AQU_aquila_under_attack_generic_desc: "The enemies are on our doorstep! Every patriots must §YARISE§! §YFOR§! §YTHE§! §YNATION§!"
+ 
+ AQU_wartime_military_reforms_generic:0 "Wartime Military Reforms"
+ AQU_wartime_military_reforms_generic_desc:0 "With our newly learned experience of modern war, we will implement them into the iron army in hopes of reaching the same level as our enemies. "
+ 
+ AQU_will_wins_Wars_generic:0 "Will Wins Wars"
+ AQU_will_wins_Wars_generic_desc:0 "Winning a war is not only about logistics, technology, or military tactics. Tt is also about the will to fight, only with the will to fight can our army succeed on the battlefield."
+ 
+ AQU_stubborn_defence_generic:0 "Stubborn Defence"
+ AQU_stubborn_defence_generic_desc:0 "In such situations, every inch of the eagle's nest must be defended, every inch of land must be fought and paid in their red Antareans blood. For every second we fought, means every second Aquila lives on."
+ 
+ AQU_discipline_above_alll_generic:0 "Discipline Above All"
+ AQU_discipline_above_alll_generic_desc:0 "Our lines are breaking, our cities are falling, and panic spreads through all fronts like wildfire. Retreating is no longer an option, we must treat every fight like it's our last. Now, It's either fight or die."
+ 
+ AQU_defence_in_depth_generic:0 "Defence In Depth"
+ AQU_defence_in_depth_generic_desc:0 "The valuable experience of warfare taught us that delaying rather than preventing the advance of an attacker and causing additional casualties by yielding space can be more tactically superior than sending thousand of men into a same trench over and over again."
+ 
+ AQU_utillze_the_terrain_generic: "Воспользоваться местностью"
+ AQU_utillze_the_terrain_generic_desc: " Our divisions are not equipped with the latest equipment, but if there is something we know deeply it is our own lands. We can use every tree, hill, and field to our advantage, and thus make the experience of any who dare to invade a living hell. "
+ 
+ AQU_strike_when_they_dont_see_generic:0 "Strike When They Don't See"
+ AQU_strike_when_they_dont_see_generic_desc:0 "No successful commander ever struck the enemy where and how they expected it. Deception is foundational to war and we must always seem to be weak when we are strong, and strong when we are weak. "
+ 
+
+          #
+          #
+  #       #       #
+
+#     #Урса          #
+
+  #               #
+          #
+          #
+          #
+
+URS_resistance_policy: "Продолжить пацификацию"
+URS_resistance_policy_desc: "Даже если наши колонии сопротивляются, мы должны им показать где их место. Мы должны продолжить политику пацификации." 
+URS_garrison_help: "Патрулировать сельскую местность Лепуса"
+URS_garrison_help_desc: "Мы должны продолжать патрулировать сельскую местность в Лепусе."
+URS_free_repair_focus: "Ужесточить охрану заводов"
+URS_free_repair_focus_desc: "Террористы могут появится в любой момент, саботажируя и взрывая наши заводы. Увеличивая количество охраны вокруг заводов может убрать эти проблемы."
+URS_equipment_shipments: "Контракты на вооружение"
+URS_equipment_shipments_desc: "Винтовки очень важны для каждой армии. Мы должны начать их закупать у других стран."
+URS_garrison_reduction: "Урсанские организации самообороны"
+URS_garrison_reduction_desc: "Повстанцы могут нанести некоторые потери во время своих атак. Создавая организации по самообороне поможет минизировать эффект от атак."
+URS_lepus_destruction: "Уловка палача"
+URS_lepus_destruction_desc: "Мы подготовимся к уничтожении нашей инфраструктуры в случае восстания Лепуса."
+URS_resistance_sweep_units: "Контр-партизанские ополчения"
+URS_resistance_sweep_units_desc: "Партизаны могут атаковать нас в любой момент. Лояльные ополченцы смогут нам помочь против повстанцев."
+
+URS_extraction_policy: "Осознать грядущий конфликт"
+URS_extraction_policy_desc: "Ситуация в колониях ухудшается с каждым днём, мы не идиоты чтобы не понимать что война неизбежна."
+URS_war_propaganda: "Curtail Defeatism"
+URS_war_propaganda_desc: "Defeat is not an option. We will win any future wars in Hydra through our willpower and strength."
+URS_mobolization_act:0 "The National Mobilization Act" # why is it mobolization
+URS_mobolization_act_desc:0 "Enacting a mobilization act could prepare us for war."
+URS_prevent_economic_collapse:0 "Embracing Autarky"
+URS_prevent_economic_collapse_desc:0 "Self sufficiency is important in every nation. We gotta follow in their steps too."
+URS_eliminate_dissent:0 "Eliminate Internal Dissent"
+URS_eliminate_dissent_desc:0 "Many internal factors in our country have been causing troubles for us recently, talking about some useless "We hate war!" "War will bring no good to our country!". Lets just silence them."
+URS_selected_service_act:0 "The Selective Service Act"
+URS_selected_service_act_desc:0 "Can we afford to choose our recruits in these trying times? I think not. Let us conscript any man that has working limbs and arms."
+URS_factory_enticement:0 "Increasing Colonial Quotas"
+URS_factory_enticement_desc:0 "We make use of the industrial capacity and resources in our colonies. But it is not enough, we should increase our quotas in Canis."
+URS_factory_moving:0 "Moving Industry to Ursa"
+URS_factory_moving_desc:0 "The industrial capacity that resides in our colonies cannot have guranteed security there, as we could lose them at any time. We should move them to the safer Ursan mainland."
+
+URS_counter_resistance_support:0 "The Hydrus Thorn"
+URS_counter_resistance_support_desc:0 "The recent independence of Hydrus from us has been an issue. They control parts of the waters leading to Lepus, and we should do something about it."
+URS_secure_west_canis:0 "Increase Troop Presence" # < this focus has nothing to do with west canis
+URS_secure_west_canis_desc:0 "Showing our troops in public spaces can increase the confidence in our army."
+URS_antiwar_orion:0 "Supporting Orionite Anti-War Activities"
+URS_antiwar_orion_desc:0 "We have many connections in the internal workings of Orion, and we can use those to great effect by supporting anti-war protests within Orion and stirring discontent within their nation."
+URS_cp_resistance_support:0 "Martial Law in West Canis"
+URS_cp_resistance_support_desc:0 "Canis has been increasing their resistance towards our rule recently. No longer will we tolerate it. We will enact martial law in the Canis region closest to us and suppress the resistance."
+URS_improve_supply:0 "Supply Motorization"
+URS_improve_supply_desc:0 "Trucks are revolutionary inventions, faster than horses while being able to carry more supplies. More trucks will benefit us."
+#URS_defense_bonus:0 "Our Finest Hour"
+URS_defense_bonus: "Оборонительная тактика"
+URS_defense_bonus_desc:0 "Planning is an important aspect within the army. If an army never planned, it would never be able to get anything done. We should prepare for any Orionite and Hydrusite attacks."
+
+URS_leave_policy: "Покидая колонии"
+URS_leave_policy_desc:0 "The situation in the colonies have developed not necessarily to our advantage. To avoid a prolonged conflict with the ever more aggressive rebels in Lepus and Canis, we will begin talks with the leaders of these groups."
+URS_holding_referendums: "Провести референдумы"
+URS_holding_referendums_desc:0 "Let the people decide themselves, do they wish to stay with Ursa?"
+URS_establish_transitional_governments: "Сформировать временное правительство"
+URS_establish_transitional_governments_desc: "
+URS_end_military_involvement_colonies: "Покончить с военным вмешательством"
+URS_end_military_involvement_colonies_desc: "
+URS_negotiate_peaceful_leaving_hydra: "Покинуть гидру"
+URS_negotiate_peaceful_leaving_hydra_desc: "Мы должны попрощатся с нашими колониями в гидре, мы дадим им знать что мы не хотим и не будем воевать."
+URS_internal_affairs: "Managing Internal Issues"
+URS_internal_affairs_desc: "
+URS_resolve_protests:0 "Resolving the Domestic Unrest"
+URS_resolve_protests_desc:0 "
+URS_kill_radical_rioters:0 "Silence Radical Protests"
+URS_kill_radical_rioters_desc: "Dangerous protestors who wish for an unknown ideology to befall upon Ursa should not be allowed to exist."
+URS_approach_hydrus: "Связатся с Гидрусом"
+URS_approach_hydrus_desc:0 "
+
+URS_radical_path:0 "Radical Uprisings"
+URS_radical_path_desc:0 "The government of Ursa has dealt themselves a humilitating blow, leaving the colonies uncontested. This is a sign of a weakening government that cannot handle any threats, and we must take control."
+stop_radical_path_ursa_tt:0 "Prevents the focus §Y$URS_radical_path$§! to be taken."
+URS_democracy_path:0 "Democratic Transition"
+URS_democracy_path_desc:0 "With the rule in Hydra ending, the monarchy has lost most of its power. This is an oppourtunity to transition towards democracy peacefully."
+URS_monarchy_path:0 "Continued Monarch Rule"
+URS_monarchy_path_desc:0 "Even as we lose our colonial holdings in Hydra, the peace in Ursa has been kept. The monarchy has not fallen."
+
+
+
+
+URS_prelude_grease_war:0 "State of Emergency"
+URS_prelude_grease_war_desc:0 "War is imminent."
+URS_economy_fixing_kill_peasants:0 "Handle the Peasant Riots" # i also never noticed it said kill peasants 🙏🙏🙏
+URS_economy_fixing_kill_peasants_desc:0 "Many peasants in our nation have started rioting against us, causing issues internally. Suppressing these riots could be the only way out."
+URS_economy_fixing2:0 "Limit Public Spending"
+URS_economy_fixing2_desc:0 "To mitigate the effects of the economic depression, we gotta limit public spending."
+URS_economy_fixing:0 "The Economic Freefall"
+URS_economy_fixing_desc:0 "Wahhh economic depression is no good for any nation"
+URS_economy_fixing3:0 "Farmer Subsidies"
+URS_economy_fixing3_desc:0 "We can subsidise our farmers to appease them, whilst getting their crops in return."
+URS_economy_fixing_trade_partners:0 "Looking Towards Centaura"
+URS_economy_fixing_trade_partners_desc:0 "We should reach out to Antares, the power of south Centaura, and negotiate for a trade deal for guns."
+URS_economy_fixing_wartime_pwa:0 "Wartime Public Works"
+URS_economy_fixing_wartime_pwa_desc:0 "In times of economic depression and war, employment is an important factor towards recovery. Having this wartime public works company can help us construct infrastructures of war whilst employing many people to work."
+URS_alcor_trenching:0 "Securing Our Most Vital Port"
+URS_alcor_trenching_desc:0 "[117.GetCapitalVictoryPointName], the closest port city in Canis to the Ursan mainland is fundamentally an important city. We should integrate the city and the region itself to Ursa."

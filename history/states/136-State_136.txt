@@ -3,6 +3,8 @@ state={
 	id=136
 	name="STATE_136"
 	resources={
+		chromium=19
+		aluminium=9
 		tungsten=7.000
 	}
 

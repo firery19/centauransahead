@@ -2,8 +2,10 @@ state={
 	id=6
 	name="STATE_6"
 	resources = {
+		steel=28.000
 		coal = 5
 		chromium = 11
+		tungsten = 20
 	}
 	history={
 		owner = ANT

@@ -70,6 +70,11 @@
  lac.6.d:0 "
  lac.6.a:0 "okay antares"
  
+ lac.1024.t:0 "Lacerta constructs Weapon of Mass Destruction"
+ lac.1024.d:0 "A huge cannon, labelled with a 5 pointed star was recently built in the Lacertan capital of Rosehall. Reports show that it is powerful enough to decimate any spot on Forma, surpassing every other weapon built up until now. If we do not retaliate now, we will surely be victims of it."
+ lac.1024.a:0 "Fight back!"
+ lac.1024.b:0 "It must be a ruse."
+ 
  # tech
  
  LAC_falling_behind_tech:0 "Falling Behind In Technology"

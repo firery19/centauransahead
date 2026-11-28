@@ -4,6 +4,10 @@
  T.ANT.2:0 "My event title"
  D.ANT.2:0 "My event description"
 
+ ANT_kalvin_tau:0 "Kalvin Tau"
+ ANT_test_field_marshall:0 "Lasram Lief"
+ ANT_test_general:0 "Nate Hewgens"
+
  #ideas CANT GET IT TO WORK
  trench_warfare_idea:0 "1900s Warfare"
  trench_warfare_idea_desc:0 "haha get stuck in a 4 year stalemate with 2 million casualties and 500k guns lost to atrition"

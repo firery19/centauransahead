@@ -1,7 +1,10 @@
 state={
 	id=205
 	name="STATE_205"
-	
+	resources={
+		coal= 7
+		steel = 11
+	}
 	history={
 		owner = CLB
 		add_core_of = CLB

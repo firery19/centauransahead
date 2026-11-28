@@ -4,6 +4,9 @@ state={
 	resources={
 		coal=10
 		steel=15.000
+		tungten = 7
+		aluminium = 0
+		chromium = 11
 	}
 	history={
 		owner = URS

@@ -3,7 +3,7 @@ state={
 	id=68
 	name="STATE_68"
 	resources={
-		rubber=8
+		rubber=3
 	}
 	history={
 		owner = RIA

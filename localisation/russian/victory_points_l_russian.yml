@@ -206,23 +206,26 @@
  VICTORY_POINTS_639:0 "Икаруз"
  
  ## TUCANESE CITIES
- VICTORY_POINTS_4486:0 "Талона" #Тайлер?
  VICTORY_POINTS_6676:0 "Лас Тринчераз"
  
  ## CENTAURIAN CITIES
  VICTORY_POINTS_6711:0 "Кабо Веска"
  VICTORY_POINTS_3642:0 "Юменград"
- VICTORY_POINTS_3662:0 "Сан Антоя"
+ VICTORY_POINTS_3662:0 "Сан Антония"
  VICTORY_POINTS_3626:0 "Вона"
- VICTORY_POINTS_2244:0 "Менкет"
+ VICTORY_POINTS_2244:0 "Менкент"
  VICTORY_POINTS_3598:0 "Тална"
- VICTORY_POINTS_3634:0 "Апастелупе"
+ VICTORY_POINTS_3634:0 "Апастелупа"
  VICTORY_POINTS_2390:0 "Калиса"
- VICTORY_POINTS_1819:0 "Сан-Лумбреджо"
- VICTORY_POINTS_3565:0 "София"
+ VICTORY_POINTS_1819:0 "Сан Лумбреджо"
+ VICTORY_POINTS_3565:0 "Софиа"
  
  ## VULPAN CITIES
- VICTORY_POINTS_4486:0 "Талона" ###Тайлер? Что тут вообще происходит?!
+ VICTORY_POINTS_1566:0 "Старый Хуттон" # theyre all just cities ingame with New _
+ VICTORY_POINTS_826:0 "Старый Сарпис"
+ VICTORY_POINTS_612:0 "Старый Фелис"
+ VICTORY_POINTS_3441:0 "Старая Авия"
+ VICTORY_POINTS_6512:0 "Мундус Экстимус" # "Edge of the World
  
  ## LACERTAN CITIES
  VICTORY_POINTS_6992:0 "Кентон и Мерривейл"

@@ -2,9 +2,7 @@ state={
 	id=104
 	name="STATE_104"
 	resources={
-		steel=12.000
-		tungsten=4.000
-		rubber=4.000
+		rubber=16.000
 	}
 	history={
 		owner = ANT

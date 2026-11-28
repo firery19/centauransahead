@@ -8,7 +8,7 @@ state={
 			infrastructure = 1
 		}
 		victory_points = {
-			6745 12
+			6745 1
 		}
 		1944.1.1.12 = {
 			owner = HYS

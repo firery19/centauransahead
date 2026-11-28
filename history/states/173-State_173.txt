@@ -1,6 +1,11 @@
 state={
 	id=173
 	name="STATE_173"
+	resources={
+		coal=13
+		steel=30
+		tungsten=21
+	}
 	history={
 		owner = HYS
 		add_core_of = HYS
@@ -11,9 +16,6 @@ state={
 			3552 1 
 			}
 		}
-	resources={
-		coal=13
-	}
 	provinces={
 		6 237 691 1324 1405 1633 1749 1960 2231 2359 3287 3552 3589 3593 3610
 	}

@@ -31,8 +31,10 @@
 
 #sub ideologies
  authoritarian_democratic:0 "Authoritarian Democratic"
+ authoritarian_democratic_noun:0 "Authoritarian Democratic"
  authoritarian_democratic_desc:0 "Although having democracy in name, authoritarian democracy is nothing like that. All of the power concentrates in hands of one leader, who only has the parliament to make his rule seem legit and popular among the populace."
- 
+ constitutional_monarchy:0 "Constitutional Monarchy"
+ constitutional_monarchy_desc:0 "Type of monarchy where monarch still holds some power, but limited."
  ultranationalism:0 "Ultranationalism"
  ultranationalism_desc:0 "Ultranationalism is an extreme and radical form of nationalism in which devotion to one's own nation or ethnic group is pushed far beyond ordinary patriotism. It asserts a belief in national or cultural supremacy, often viewing other nations or minority groups with hostility."
 
@@ -51,18 +53,18 @@
  RIA_fascism_party_long:0 "Riaan Nationalist Party - Ultranationalist Faction"
  RIA_communism_party:0 "CPR"
  RIA_communism_party_long:0 "Collectivist Party of Riaa" #i cant be bothered doing all the parties for all nations so ill just do the ruling ones
- CLB_democratic_party:0 "CC"
- CLB_democratic_party_long:0 "United Columba Coalition"
- CLB_democratic_left_party:0 "PP"
- CLB_democratic_left_party_long:0 "Progressive Party"
  GRS_neutrality_party:0 "House of Flamenco"
  GRS_neutrality_party_long:0 "House of Flamenco"
  VEG_neutrality_party:0 "House of Verde"
  VEG_neutrality_party_long:0 "House of Verde"
  VUL_neutrality_party:0 "House Zvezda"
  VUL_neutrality_party_long:0 "House Zvezda"
- VUL_democratic_party:0 "RNP"
- VUL_democratic_party_long:0 "Riaan Nationalist Party"
+ VUL_democratic_party:0 "RNP (L)"
+ VUL_democratic_party_long:0 "Riaan Nationalist Party - Liberals"
+ VUL_auth_dem_party:0 "RNP (N)"
+ VUL_auth_dem_party_long:0 "Riaan Nationalist Party - Nationalists"
+ VUL_democratic_right_party:0 "RNP (C)"
+ VUL_democratic_right_party_long:0 "Riaan Nationalist Party - Capitalist Faction"
  LAC_auth_dem_party:0 "Democratic Peoples Party"
  LAC_auth_dem_party_long:0 "Democratic Peoples Party"
  LAC_democratic_left_party:0 "LUDaSP"
@@ -160,3 +162,6 @@
  centrism_desc:1 "Centrism is a form of government which wants to achieve common sense solutions that appropriately address current and future needs, that support the public trust and serve the common good with consideration of risk and capacity in context of these needs."
  anarchism:0 "Anarchism"
  anarchism_desc:0 "Anarchism is the rejection of authority itself, promoting the division of society into self-managing and self-governing collectives instead of a singular, centralized state."
+ 
+ #####
+ no_subideology:0 "[?THIS.current_party_ideology_group.GetTokenLocalizedKey]"

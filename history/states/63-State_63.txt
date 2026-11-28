@@ -2,6 +2,9 @@
 state={
 	id=63
 	name="STATE_63"
+	resources={
+		chromium = 13
+	}
 	history = {
 		owner = RIA
 		add_core_of = RIA

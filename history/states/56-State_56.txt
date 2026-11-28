@@ -15,7 +15,10 @@ state={
 
 		}
 		victory_points = {
-			3897 13 
+			3897 5
+		}
+		victory_points = {
+			3966 15
 		}
 	#	1944.1.1.12 = {
 	#		owner = ANT

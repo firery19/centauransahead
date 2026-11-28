@@ -8,15 +8,16 @@ state={
 	history={
 		owner = AQU
 		add_core_of = AQU
-		
-		1944.1.1 = {
-			owner = ANT
-		}
-		
+1944.1.1 = {
+	owner = ANT
+}
 		buildings = {
 			arms_factory = 0
 			industrial_complex = 1
 			infrastructure = 3
+			198 = {
+				naval_base = 4
+			}
 		}
 		victory_points = {
 			4796 30

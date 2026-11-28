@@ -2,15 +2,12 @@ state={
 	id=40
 	name="STATE_40"
 	resources = {
-		steel = 4
+		steel = 11
 	}
 	history = {
 		owner = CET
 		add_core_of = CET
 		add_core_of = ERI
-		add_dynamic_modifier = { 
-			modifier = eridanus_state_modifier
-		}
 		buildings = {
 			
 			industrial_complex = 1

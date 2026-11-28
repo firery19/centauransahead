@@ -2,6 +2,13 @@
 state={
 	id=17
 	name="STATE_17"
+	resources={
+		coal = 3
+		steel = 6
+		tungten = 2
+		aluminium = 2
+		chromium = 1
+	}
 
 	history={
 		owner = LAC

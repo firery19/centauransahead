@@ -5,6 +5,7 @@ state={
 	resources={
 		chromium=26.000
 		coal = 15
+		steel= 30
 	}
 
 	history={

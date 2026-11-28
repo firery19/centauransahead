@@ -6,9 +6,6 @@ state={
 		owner = CET
 		add_core_of = CET
 		add_core_of = ERI
-		add_dynamic_modifier = { 
-			modifier = eridanus_state_modifier
-		}
 		buildings = {
 			infrastructure = 1
 		}

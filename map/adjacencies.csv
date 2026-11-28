@@ -151,6 +151,8 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 4053;3997;impassable;-1;-1;-1;-1;-1;;grusa-columba
 1769;3935;impassable;-1;-1;-1;-1;-1;;grusa-columba
 1769;3954;impassable;-1;-1;-1;-1;-1;;grusa-columba
+3937;3954;impassable;-1;-1;-1;-1;-1;;grusa-columba
+3966;3954;impassable;-1;-1;-1;-1;-1;;grusa-columba
 
 # VEGA
 # murus
@@ -210,6 +212,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 3743;3758;impassable;-1;-1;-1;-1;-1;;macer mountains
 3743;926;impassable;-1;-1;-1;-1;-1;;macer mountains
 926;3789;impassable;-1;-1;-1;-1;-1;;macer mountains
+3836;3789;impassable;-1;-1;-1;-1;-1;;macer mountains
 #clb-ria
 1309;2342;impassable;-1;-1;-1;-1;-1;;macer mountains
 1309;1817;impassable;-1;-1;-1;-1;-1;;macer mountains
@@ -244,6 +247,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 1604;3930;impassable;-1;-1;-1;-1;-1;;macer mountains
 1604;3917;impassable;-1;-1;-1;-1;-1;;macer mountains
 #blob
+146;3877;impassable;-1;-1;-1;-1;-1;;macer mountains
 146;892;impassable;-1;-1;-1;-1;-1;;macer mountains
 146;3815;impassable;-1;-1;-1;-1;-1;;macer mountains
 3815;2472;impassable;-1;-1;-1;-1;-1;;macer mountains
@@ -350,5 +354,4 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 
 -1;-1;-1;-1;-1;-1;-1;-1;;
 -1;-1;;-1;-1;-1;-1;-1;-1 
-2745;6793;sea;75033;-1;-1;-1;-1;;cetan islands # < i wonder what this is .?
 #x;x;sea;x;-1;-1;-1;-1;;x

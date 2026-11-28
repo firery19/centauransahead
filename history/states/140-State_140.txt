@@ -2,7 +2,10 @@
 state={
 	id=140
 	name="STATE_140"
-
+	resources={
+		coal=11
+		rubber=18.000
+	}
 	history={
 		owner = ORI
 		add_core_of = ORI
@@ -28,10 +31,6 @@ state={
 		victory_points = {
 			5842 5 
 		}
-
-	}
-	resources={
-		coal=5
 
 	}
 	provinces={

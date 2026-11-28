@@ -4,6 +4,7 @@ state={
 	name="STATE_145"
 	resources = {
 		oil = 2
+		aluminium = 9
 	}
 	history={
 		owner = ORI

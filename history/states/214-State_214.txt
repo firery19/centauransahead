@@ -5,6 +5,7 @@ state={
 	resources={
 		steel=0.000
 		tungsten=0.000
+		aluminium = 6
 	}
 
 	history={

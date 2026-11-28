@@ -49,7 +49,7 @@
  #VICTORY_POINTS_2910:0 "Dair" #from MenNemMane
  VICTORY_POINTS_3883:0 "Tethra and Eymen"
  
- ## CETAN CITIES #credit to Handsndeck for them names
+ ## CETAN CITIES #Handsndeck for them names
  ## south corvus
  VICTORY_POINTS_2749:0 "Blackton"
  VICTORY_POINTS_1827:0 "Multa"
@@ -201,16 +201,15 @@
  VICTORY_POINTS_2357:0 "Coren"
  VICTORY_POINTS_3798:0 "Junon"
  ## LINGSTONIA
- VICTORY_POINTS_1538:0 "Berrysburg"
+ VICTORY_POINTS_1838:0 "Mamond"
 
  ## RIAAN CITIES
  VICTORY_POINTS_1223:0 "Riaacity"
- VICTORY_POINTS_3449:0 "Äußerst"
- VICTORY_POINTS_3336:0 "Ende"
- VICTORY_POINTS_639:0 "Icarus"
+ VICTORY_POINTS_3449:0 "Äußerst" # A walled city on a lake in Frieren
+ VICTORY_POINTS_3336:0 "Ende" # Northernmost tip of the continent (in Frieren, again)
+ VICTORY_POINTS_639:0 "Icarus" # Who flew too close to the sun?
  
  ## TUCANESE CITIES
- VICTORY_POINTS_4486:0 "Talona" #bruh
  VICTORY_POINTS_6676:0 "Las Trincheras"
  
  ## CENTAURIAN CITIES
@@ -226,7 +225,11 @@
  VICTORY_POINTS_3565:0 "Sofía"
  
  ## VULPAN CITIES
- VICTORY_POINTS_4486:0 "Talona"
+ VICTORY_POINTS_1566:0 "Old Hutton" # theyre all just cities ingame with New _
+ VICTORY_POINTS_826:0 "Old Sarpis"
+ VICTORY_POINTS_612:0 "Old Fellis"
+ VICTORY_POINTS_3441:0 "Old Avia"
+ VICTORY_POINTS_6512:0 "Mundus Extimus" # "Edge of the World
  
  ## LACERTAN CITIES
  VICTORY_POINTS_6992:0 "Kenton and Merrivale"

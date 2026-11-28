@@ -4,9 +4,10 @@ state={
 	name="STATE_47"
 	resources={
 		coal=3.000
-		steel=4.000
-		aluminium=2.000
-		tungsten=6.000
+		steel=13.000
+		aluminium=8.000
+		tungsten=11.000
+		chromium = 9
 	}
 
 	history={

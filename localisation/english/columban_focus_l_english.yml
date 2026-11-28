@@ -1,20 +1,20 @@
 ﻿l_english:
  
 #PARTIES
-CLB_democratic_left_party:0 "RPC"
-CLB_democratic_left_party_long:0 "Radical Party of Columba"
+CLB_democratic_left_party:0 "PAC"
+CLB_democratic_left_party_long:0 "Progressive Alliance of Columba"
  
-CLB_democratic_party:0 "LLC"
-CLB_democratic_party_long:0 "Liberal League of Columba"
+CLB_democratic_party:0 "TLP"
+CLB_democratic_party_long:0 "Traditionalist Liberal Party of Columba"
  
-CLB_democratic_right_party:0 "DUC"
-CLB_democratic_right_party_long:0 "Democratic Union of Columba"
+CLB_democratic_right_party:0 "NCP"
+CLB_democratic_right_party_long:0 "National party of Columba"
  
 CLB_communism_party:0 "CPC"
 CLB_communism_party_long:0 "Collectivist Party of Columba"
  
 CLB_fascism_party:0 "CNF"
-CLB_fascism_party_long:0 "Columban National Front"
+CLB_fascism_party_long:0 "Columban Nationalist Front"
 
 CLB_auth_dem_party:0 "Columban Armed Forces"
 CLB_auth_dem_party_long:0 "Columban Armed Forces"
@@ -40,8 +40,8 @@ CLB_looming_miner_strike_idea_desc:0 "The working conditions of the miners in Co
 
 ##MOUNTAIN LARP
 CLB_add_on_to_disjointed_country_tt:0 "Modify § Disjointed Country§! by"
-CLB_reduce_debuff_resoureces_tt:0 " Resource Gain: §G+5%§!"
-CLB_reduce_debuff_building_slots_tt:0 " Building Slots: §G+10%§!"
+CLB_reduce_debuff_resoureces_tt:0 "Resource Gain: §G+5%§!"
+CLB_reduce_debuff_building_slots_tt:0 "Building Slots: §G+10%§!"
 
 ##AGRICULTURE LARP
 
@@ -139,12 +139,14 @@ CLB_Open_the_Phact_politechnic_desc:0 "We need to open the Phact politechnic to 
 
 ##Political LARP
 
-CLB_Continue_Miron_Blackwell's_socialist_government:0 "Continue Miron Blackwell's Government"
-CLB_Continue_Miron_Blackwell's_socialist_government_desc:0 "Miron Blackwell's government has been successful in his two first years in office, it needs to adress the elefant in the room, the looming miner strike, or it may collapse."
+CLB_adress_the_elefant_in_the_room:0 "Address The Elefant In The Room"
+CLB_adress_the_elefant_in_the_room_desc:0 "We need to address the looming general strike that threatens to paralyze our country. We have ignored the concerns of the workers for too long, and now we must take action to prevent the crisis from escalating even more. Lets say that there are people in the goverment that propose more extreme measures..."
 
-CLB_Rally_the_people:0 "Rally The People"
-CLB_Rally_the_people_desc:0 "We need to rally the people behind our government to ensure that we have the support we need to implement our policies and address the challenges facing our nation."
+CLB_back_kenneths_administration:0 "Trust Thortons's Administration"
+CLB_back_kenneths_administration_desc:0 "The elected govermnet is facing a crisis of legitimacy, and we need to support the administration of President Kenneth to ensure stability and continuity in our country. We must trust that the elected govermnet is capable of addressing the challenges we face."
 
-CLB_Address_the_parliament:0 "Address The Parliament"
-CLB_Address_the_parliament_desc:0 "Miron Blackwell needs to address the parliament to present his government's policies and plans to address the actual crises."
+##EVIL LARP##
+
+CLB_a_call_in_the_middle_of_the_night:0 "A Call in the Middle of the Night"
+CLB_a_call_in_the_middle_of_the_night_desc:0 "The leader of the armed forces, Field Marshal Mons Specula, has called for a meeting in the middle of the night with some of the key military figures, members of CNF and some important business leaders. This is a critical moment for our country, and we must carefully consider the consequences of our decisions."
 
